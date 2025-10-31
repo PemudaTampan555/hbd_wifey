@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 💗</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/main.css" />
+</head>
+<body>
+  <audio class="song" loop>
+    <source src="./music/hbd.mp3">
+  </audio>
+
+  <div class="petals-container"></div>
+  <div class="bloom-flower"></div>
+
+  <!-- 💧 Tetesan Air -->
+  <svg class="water-drop" viewBox="0 0 100 120">
+    <defs>
+      <radialGradient id="waterGrad" cx="40%" cy="40%">
+        <stop offset="0%" style="stop-color:#e3f2fd;stop-opacity:0.9" />
+        <stop offset="50%" style="stop-color:#90caf9;stop-opacity:0.95" />
+        <stop offset="100%" style="stop-color:#42a5f5;stop-opacity:1" />
+      </radialGradient>
+      <filter id="waterGlow">
+        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+        <feMerge>
+          <feMergeNode in="coloredBlur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+    <path class="drop-shape" d="M50,10 Q30,40 30,60 Q30,85 50,95 Q70,85 70,60 Q70,40 50,10 Z" 
+          fill="url(#waterGrad)" filter="url(#waterGlow)" opacity="0.9"/>
+    <ellipse cx="42" cy="50" rx="8" ry="12" fill="#ffffff" opacity="0.4"/>
+    <circle cx="38" cy="45" r="3" fill="#ffffff" opacity="0.6"/>
+  </svg>
+
+  <!-- 🌸 SVG Definitions (gradien & filter yang dipake bersama) -->
+  <svg style="position: absolute; width: 0; height: 0;">
+    <defs>
+      <radialGradient id="petalGrad1" cx="50%" cy="50%">
+        <stop offset="0%" style="stop-color:#ffe0ec;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#ffb3d9;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#ff80c4;stop-opacity:1" />
+      </radialGradient>
+      <radialGradient id="petalGrad2" cx="50%" cy="50%">
+        <stop offset="0%" style="stop-color:#fff0f7;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#ffc8e8;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#ff9dd9;stop-opacity:1" />
+      </radialGradient>
+      <radialGradient id="centerGlow" cx="50%" cy="50%">
+        <stop offset="0%" style="stop-color:#fff4cc;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#ffe066;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#ffcc00;stop-opacity:0.9" />
+      </radialGradient>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+        <feMerge>
+          <feMergeNode in="coloredBlur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <linearGradient id="stemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#8b6f4e;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#a0826d;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#6b5344;stop-opacity:1" />
+      </linearGradient>
+      <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#7cb342;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#558b2f;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- 🌱 Rumput -->
+  <div class="grass-container">
+    <svg class="grass-blade grass-1" viewBox="0 0 20 60">
+      <path d="M10,60 Q8,40 10,20 Q12,10 10,0" stroke="url(#grassGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-2" viewBox="0 0 20 60">
+      <path d="M10,60 Q12,40 10,20 Q8,10 10,0" stroke="url(#grassGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-3" viewBox="0 0 20 60">
+      <path d="M10,60 Q9,40 10,20 Q11,10 10,0" stroke="url(#grassGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-4" viewBox="0 0 20 60">
+      <path d="M10,60 Q11,40 10,20 Q9,10 10,0" stroke="url(#grassGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-5" viewBox="0 0 20 60">
+      <path d="M10,60 Q8,40 10,20 Q12,10 10,0" stroke="url(#grassGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-6" viewBox="0 0 20 60">
+      <path d="M10,60 Q12,40 10,20 Q8,10 10,0" stroke="url(#grassGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-7" viewBox="0 0 20 60">
+      <path d="M10,60 Q9,40 10,20 Q11,10 10,0" stroke="url(#grassGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <svg class="grass-blade grass-8" viewBox="0 0 20 60">
+      <path d="M10,60 Q11,40 10,20 Q9,10 10,0" stroke="url(#grassGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- 🦋 Kupu-kupu yang terbang -->
+  <div class="butterfly-container">
+    <svg class="butterfly butterfly-1" viewBox="0 0 100 80">
+      <g class="butterfly-body">
+        <ellipse class="wing wing-left-top" cx="35" cy="30" rx="20" ry="25" fill="#ff9dd9" opacity="0.9" transform="rotate(-20 35 30)"/>
+        <ellipse cx="35" cy="30" rx="15" ry="20" fill="#ffb3e6" opacity="0.7" transform="rotate(-20 35 30)"/>
+        <ellipse class="wing wing-left-bottom" cx="38" cy="55" rx="15" ry="18" fill="#ffc8e8" opacity="0.9" transform="rotate(-10 38 55)"/>
+        <ellipse class="wing wing-right-top" cx="65" cy="30" rx="20" ry="25" fill="#ff9dd9" opacity="0.9" transform="rotate(20 65 30)"/>
+        <ellipse cx="65" cy="30" rx="15" ry="20" fill="#ffb3e6" opacity="0.7" transform="rotate(20 65 30)"/>
+        <ellipse class="wing wing-right-bottom" cx="62" cy="55" rx="15" ry="18" fill="#ffc8e8" opacity="0.9" transform="rotate(10 62 55)"/>
+        <ellipse cx="50" cy="45" rx="4" ry="25" fill="#8b6f4e"/>
+        <circle cx="50" cy="25" r="5" fill="#6b5344"/>
+        <path d="M50,25 Q45,15 43,10" stroke="#6b5344" stroke-width="1.5" fill="none"/>
+        <circle cx="43" cy="10" r="2" fill="#ff9dd9"/>
+        <path d="M50,25 Q55,15 57,10" stroke="#6b5344" stroke-width="1.5" fill="none"/>
+        <circle cx="57" cy="10" r="2" fill="#ff9dd9"/>
+      </g>
+    </svg>
+
+    <svg class="butterfly butterfly-2" viewBox="0 0 100 80">
+      <g class="butterfly-body">
+        <ellipse class="wing wing-left-top" cx="35" cy="30" rx="20" ry="25" fill="#ffc8e8" opacity="0.9" transform="rotate(-20 35 30)"/>
+        <ellipse cx="35" cy="30" rx="15" ry="20" fill="#ffe0f0" opacity="0.7" transform="rotate(-20 35 30)"/>
+        <ellipse class="wing wing-left-bottom" cx="38" cy="55" rx="15" ry="18" fill="#ffb3d9" opacity="0.9" transform="rotate(-10 38 55)"/>
+        <ellipse class="wing wing-right-top" cx="65" cy="30" rx="20" ry="25" fill="#ffc8e8" opacity="0.9" transform="rotate(20 65 30)"/>
+        <ellipse cx="65" cy="30" rx="15" ry="20" fill="#ffe0f0" opacity="0.7" transform="rotate(20 65 30)"/>
+        <ellipse class="wing wing-right-bottom" cx="62" cy="55" rx="15" ry="18" fill="#ffb3d9" opacity="0.9" transform="rotate(10 62 55)"/>
+        <ellipse cx="50" cy="45" rx="4" ry="25" fill="#8b6f4e"/>
+        <circle cx="50" cy="25" r="5" fill="#6b5344"/>
+        <path d="M50,25 Q45,15 43,10" stroke="#6b5344" stroke-width="1.5" fill="none"/>
+        <circle cx="43" cy="10" r="2" fill="#ffc8e8"/>
+        <path d="M50,25 Q55,15 57,10" stroke="#6b5344" stroke-width="1.5" fill="none"/>
+        <circle cx="57" cy="10" r="2" fill="#ffc8e8"/>
+      </g>
+    </svg>
+
+    <svg class="butterfly butterfly-3" viewBox="0 0 100 80">
+      <g class="butterfly-body">
+        <ellipse class="wing wing-left-top" cx="35" cy="30" rx="20" ry="25" fill="#ffb3e6" opacity="0.9" transform="rotate(-20 35 30)"/>
+        <ellipse cx="35" cy="30" rx="15" ry="20" fill="#ffd6f0" opacity="0.7" transform="rotate(-20 35 30)"/>
+        <ellipse class="wing wing-left-bottom" cx="38" cy="55" rx="15" ry="18" fill="#ff9dd9" opacity="0.9" transform="rotate(-10 38 55)"/>
+        <ellipse class="wing wing-right-top" cx="65" cy="30" rx="20" ry="25" fill="#ffb3e6" opacity="0.9" transform="rotate(20 65 30)"/>
+        <ellipse cx="65" cy="30" rx="15" ry="20" fill="#ffd6f0" opacity="0.7" transform="rotate(20 65 30)"/>
+        <ellipse class="wing wing-right-bottom" cx="62" cy="55" rx="15" ry="18" fill="#ff9dd9" opacity="0.9" transform="rotate(10 62 55)"/>
+        <ellipse cx="50" cy="45" rx="4" ry="25" fill="#8b6f4e"/>
+        <circle cx="50" cy="25" r="5" fill="#6b5344"/>
+        <path d="M50,25 Q45,15 43,10" stroke="#6b5344" stroke-width="1.5" fill="none"/>
+        <circle cx="43" cy="10" r="2" fill="#ffb3e6"/>
+        <path d="M50,25 Q55,15 57,10" stroke="#6b5344" stroke-width="1.5" fill="none"/>
+        <circle cx="57" cy="10" r="2" fill="#ffb3e6"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- 🌸 Bunga Sakura 1 (paling kiri - kecil) -->
+  <svg class="sakura-flower flower-1" viewBox="0 0 300 400">
+    <g class="stem-main">
+      <path d="M150,400 Q148,360 150,320 Q152,290 150,260" stroke="url(#stemGrad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="leaf leaf-left">
+      <ellipse cx="135" cy="310" rx="14" ry="22" fill="#90c695" opacity="0.85" transform="rotate(-45 135 310)"/>
+    </g>
+    <g class="flower-bloom" transform="translate(150, 240)">
+      <g class="petal petal-1" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad1)"/>
+      </g>
+      <g class="petal petal-2" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad2)" transform="rotate(72)"/>
+      </g>
+      <g class="petal petal-3" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad1)" transform="rotate(144)"/>
+      </g>
+      <g class="petal petal-4" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad2)" transform="rotate(216)"/>
+      </g>
+      <g class="petal petal-5" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad1)" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="9" fill="url(#centerGlow)" filter="url(#glow)"/>
+      <g class="stamens">
+        <circle cx="0" cy="-4" r="1.5" fill="#ff6b9d"/>
+        <circle cx="3.5" cy="-2" r="1.5" fill="#ff6b9d"/>
+        <circle cx="3.5" cy="2" r="1.5" fill="#ff6b9d"/>
+        <circle cx="-3.5" cy="-2" r="1.5" fill="#ff6b9d"/>
+        <circle cx="-3.5" cy="2" r="1.5" fill="#ff6b9d"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- 🌸 Bunga Sakura 2 (kiri tengah - sedang) -->
+  <svg class="sakura-flower flower-2" viewBox="0 0 300 400">
+    <g class="stem-main">
+      <path d="M150,400 Q148,350 150,300 Q152,270 150,240" stroke="url(#stemGrad)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="leaf leaf-left">
+      <ellipse cx="135" cy="290" rx="17" ry="28" fill="#90c695" opacity="0.85" transform="rotate(-45 135 290)"/>
+    </g>
+    <g class="flower-bloom" transform="translate(150, 220)">
+      <g class="petal petal-1" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad2)"/>
+      </g>
+      <g class="petal petal-2" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad1)" transform="rotate(72)"/>
+      </g>
+      <g class="petal petal-3" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad2)" transform="rotate(144)"/>
+      </g>
+      <g class="petal petal-4" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad1)" transform="rotate(216)"/>
+      </g>
+      <g class="petal petal-5" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad2)" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="11" fill="url(#centerGlow)" filter="url(#glow)"/>
+      <g class="stamens">
+        <circle cx="0" cy="-5" r="2" fill="#ff6b9d"/>
+        <circle cx="4.5" cy="-2.5" r="2" fill="#ff6b9d"/>
+        <circle cx="4.5" cy="2.5" r="2" fill="#ff6b9d"/>
+        <circle cx="-4.5" cy="-2.5" r="2" fill="#ff6b9d"/>
+        <circle cx="-4.5" cy="2.5" r="2" fill="#ff6b9d"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- 🌸 Bunga Sakura 3 (tengah - besar) -->
+  <svg class="sakura-flower flower-3" viewBox="0 0 300 400">
+    <g class="stem-main">
+      <path d="M150,400 Q148,350 150,300 Q152,250 150,200 Q148,150 150,100" stroke="url(#stemGrad)" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="leaf leaf-left">
+      <ellipse cx="130" cy="250" rx="20" ry="35" fill="#90c695" opacity="0.85" transform="rotate(-45 130 250)"/>
+      <path d="M130,235 Q125,250 130,265" stroke="#6b9c70" stroke-width="1.5" fill="none"/>
+    </g>
+    <g class="leaf leaf-right">
+      <ellipse cx="170" cy="200" rx="18" ry="32" fill="#8bc590" opacity="0.85" transform="rotate(45 170 200)"/>
+      <path d="M170,185 Q175,200 170,215" stroke="#6b9c70" stroke-width="1.5" fill="none"/>
+    </g>
+    <g class="flower-bloom" transform="translate(150, 80)">
+      <g class="petal petal-1" filter="url(#glow)">
+        <ellipse cx="0" cy="-35" rx="22" ry="38" fill="url(#petalGrad1)"/>
+        <path d="M0,-50 Q0,-40 0,-20" stroke="#ff9dd9" stroke-width="1" opacity="0.6" fill="none"/>
+      </g>
+      <g class="petal petal-2" filter="url(#glow)">
+        <ellipse cx="0" cy="-35" rx="22" ry="38" fill="url(#petalGrad2)" transform="rotate(72)"/>
+        <path d="M0,-50 Q0,-40 0,-20" stroke="#ffc8e8" stroke-width="1" opacity="0.6" fill="none" transform="rotate(72)"/>
+      </g>
+      <g class="petal petal-3" filter="url(#glow)">
+        <ellipse cx="0" cy="-35" rx="22" ry="38" fill="url(#petalGrad1)" transform="rotate(144)"/>
+        <path d="M0,-50 Q0,-40 0,-20" stroke="#ff9dd9" stroke-width="1" opacity="0.6" fill="none" transform="rotate(144)"/>
+      </g>
+      <g class="petal petal-4" filter="url(#glow)">
+        <ellipse cx="0" cy="-35" rx="22" ry="38" fill="url(#petalGrad2)" transform="rotate(216)"/>
+        <path d="M0,-50 Q0,-40 0,-20" stroke="#ffc8e8" stroke-width="1" opacity="0.6" fill="none" transform="rotate(216)"/>
+      </g>
+      <g class="petal petal-5" filter="url(#glow)">
+        <ellipse cx="0" cy="-35" rx="22" ry="38" fill="url(#petalGrad1)" transform="rotate(288)"/>
+        <path d="M0,-50 Q0,-40 0,-20" stroke="#ff9dd9" stroke-width="1" opacity="0.6" fill="none" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="12" fill="url(#centerGlow)" filter="url(#glow)"/>
+      <circle cx="0" cy="0" r="8" fill="#ffe066" opacity="0.9"/>
+      <g class="stamens">
+        <circle cx="0" cy="-6" r="2" fill="#ff6b9d"/>
+        <circle cx="5" cy="-3" r="2" fill="#ff6b9d"/>
+        <circle cx="5" cy="3" r="2" fill="#ff6b9d"/>
+        <circle cx="-5" cy="-3" r="2" fill="#ff6b9d"/>
+        <circle cx="-5" cy="3" r="2" fill="#ff6b9d"/>
+      </g>
+    </g>
+    <g class="shimmer-particles">
+      <circle class="shimmer s1" cx="120" cy="60" r="2" fill="#ffe6f9" opacity="0"/>
+      <circle class="shimmer s2" cx="180" cy="70" r="3" fill="#fff0fa" opacity="0"/>
+      <circle class="shimmer s3" cx="140" cy="50" r="2" fill="#ffe6f9" opacity="0"/>
+      <circle class="shimmer s4" cx="160" cy="90" r="2.5" fill="#fff0fa" opacity="0"/>
+      <circle class="shimmer s5" cx="150" cy="45" r="2" fill="#ffe6f9" opacity="0"/>
+    </g>
+  </svg>
+
+  <!-- 🌸 Bunga Sakura 4 (kanan tengah - sedang) -->
+  <svg class="sakura-flower flower-4" viewBox="0 0 300 400">
+    <g class="stem-main">
+      <path d="M150,400 Q152,350 150,300 Q148,270 150,240" stroke="url(#stemGrad)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="leaf leaf-right">
+      <ellipse cx="165" cy="290" rx="17" ry="28" fill="#8bc590" opacity="0.85" transform="rotate(45 165 290)"/>
+    </g>
+    <g class="flower-bloom" transform="translate(150, 220)">
+      <g class="petal petal-1" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad1)"/>
+      </g>
+      <g class="petal petal-2" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad2)" transform="rotate(72)"/>
+      </g>
+      <g class="petal petal-3" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad1)" transform="rotate(144)"/>
+      </g>
+      <g class="petal petal-4" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad2)" transform="rotate(216)"/>
+      </g>
+      <g class="petal petal-5" filter="url(#glow)">
+        <ellipse cx="0" cy="-30" rx="20" ry="34" fill="url(#petalGrad1)" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="11" fill="url(#centerGlow)" filter="url(#glow)"/>
+      <g class="stamens">
+        <circle cx="0" cy="-5" r="2" fill="#ff6b9d"/>
+        <circle cx="4.5" cy="-2.5" r="2" fill="#ff6b9d"/>
+        <circle cx="4.5" cy="2.5" r="2" fill="#ff6b9d"/>
+        <circle cx="-4.5" cy="-2.5" r="2" fill="#ff6b9d"/>
+        <circle cx="-4.5" cy="2.5" r="2" fill="#ff6b9d"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- 🌸 Bunga Sakura 5 (paling kanan - kecil) -->
+  <svg class="sakura-flower flower-5" viewBox="0 0 300 400">
+    <g class="stem-main">
+      <path d="M150,400 Q152,360 150,320 Q148,290 150,260" stroke="url(#stemGrad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="leaf leaf-right">
+      <ellipse cx="165" cy="310" rx="14" ry="22" fill="#8bc590" opacity="0.85" transform="rotate(45 165 310)"/>
+    </g>
+    <g class="flower-bloom" transform="translate(150, 240)">
+      <g class="petal petal-1" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad2)"/>
+      </g>
+      <g class="petal petal-2" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad1)" transform="rotate(72)"/>
+      </g>
+      <g class="petal petal-3" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad2)" transform="rotate(144)"/>
+      </g>
+      <g class="petal petal-4" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad1)" transform="rotate(216)"/>
+      </g>
+      <g class="petal petal-5" filter="url(#glow)">
+        <ellipse cx="0" cy="-26" rx="16" ry="28" fill="url(#petalGrad2)" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="9" fill="url(#centerGlow)" filter="url(#glow)"/>
+      <g class="stamens">
+        <circle cx="0" cy="-4" r="1.5" fill="#ff6b9d"/>
+        <circle cx="3.5" cy="-2" r="1.5" fill="#ff6b9d"/>
+        <circle cx="3.5" cy="2" r="1.5" fill="#ff6b9d"/>
+        <circle cx="-3.5" cy="-2" r="1.5" fill="#ff6b9d"/>
+        <circle cx="-3.5" cy="2" r="1.5" fill="#ff6b9d"/>
+      </g>
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="one">
+      <h1 class="one">Hi <span id="name">Najah</span></h1>
+      <p class="two" id="greetingText">I really like your name btw 💕</p>
+    </div>
+
+    <div class="three">
+      <p>It's your birthday!! 🎉</p>
+    </div>
+
+    <div class="four">
+      <div class="text-box">
+        <p class="hbd-chatbox">
+          Happy birthday yaaaa sayangkuuuu hari yang spesial ya buat kamu, awalnya sih bingung banget mau ngasih hadiah apa ntah beli boneka imut imut tapi akhirnya aku memutuskan buat bayarin kamu les utbk aja karena aku rasa lebih berguna buat kedepannya, ndaa kok kamu nda belajar sendirian sayang aku bantu sebisa aku yaaa kalo ngerasa ndaada yang melihat bagaimana usaha kamu aku selalu melihat bagimana kamu berusaha sayang dan yaaa aku bakal selalu bangga ke kamu bagaimanapun keadaannya, jujur agak sedih sih ngeliat repost kamu dan bagaimana kamu dulu diperlakukan tapi aku disini kok sekarang best boy (i think). Semoga panjang umur yaa cintakuu yang terbaik buat kedepannya ntah buat kita buat semuanya i hope ur day amazing as u are hehe i love youuu more than anything cantikuuuu 💗
+        </p>
+        <p class="fake-btn">Send</p>
+      </div>
+    </div>
+
+    <div class="five">
+      <p class="idea-1">That's what I was going to do.</p>
+      <p class="idea-2">But then I stopped.</p>
+      <p class="idea-3">I realised, I wanted to do something<br><strong>special</strong>.</p>
+      <p class="idea-4">Because,</p>
+      <p class="idea-5">You are Special <span>:)</span></p>
+      <p class="idea-6"><span>S</span><span>O</span></p>
+    </div>
+
+    <div class="six">
+      <img src="./img/63.jpg" alt="profile" class="profile-picture" />
+      <img src="img/hat.svg" alt="hat" class="hat" />
+      <div class="wish">
+        <h3 class="wish-hbd">Happy Birthday!</h3>
+        <h5 id="wishText">You deserve all the happiness in the world 💗</h5>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="./script/main.js"></script>
+</body>
+</html>
