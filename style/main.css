@@ -451,7 +451,10 @@ body {
 }
 
 .sakura-flower.show {
-  animation: appearFlower 8s ease-out forwards;
+  animation: appearFlower 3s ease-out forwards;
+  /* Bunga tetap ada setelah animasi */
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
 }
 
 @keyframes appearFlower {
@@ -528,8 +531,28 @@ body {
 /* Animasi kelopak mekar satu per satu dengan efek dramatis */
 .sakura-flower .petal {
   opacity: 0;
-  transform-origin: 150px 80px;
   transform: scale(0) rotate(0deg);
+}
+
+/* Transform origin yang berbeda untuk tiap bunga sesuai posisi center-nya */
+.flower-1 .petal {
+  transform-origin: 150px 240px;
+}
+
+.flower-2 .petal {
+  transform-origin: 150px 220px;
+}
+
+.flower-3 .petal {
+  transform-origin: 150px 80px;
+}
+
+.flower-4 .petal {
+  transform-origin: 150px 220px;
+}
+
+.flower-5 .petal {
+  transform-origin: 150px 240px;
 }
 
 .flower-1.show .petal,
@@ -683,20 +706,62 @@ body {
   animation-delay: 5s;
 }
 
+.flower-1.show .flower-bloom {
+  transform-origin: 150px 240px;
+}
+
+.flower-2.show .flower-bloom {
+  transform-origin: 150px 220px;
+}
+
+.flower-3.show .flower-bloom {
+  transform-origin: 150px 80px;
+}
+
+.flower-4.show .flower-bloom {
+  transform-origin: 150px 220px;
+}
+
+.flower-5.show .flower-bloom {
+  transform-origin: 150px 240px;
+}
+
 @keyframes gentleBreathing {
   0%, 100% {
-    transform: translate(150px, 80px) scale(1);
+    transform: scale(1);
   }
   50% {
-    transform: translate(150px, 80px) scale(1.03);
+    transform: scale(1.03);
   }
 }
 
 @media screen and (max-width: 500px) {
-  .four .text-box { width: 90%; }
-  .idea-6 span { font-size: 9rem; }
-  .wish-hbd { font-size: 2.2em; }
-  .wish h5 { font-size: 1.4rem; }
+  .one { font-size: 2.5rem; }
+  .two { font-size: 1rem; }
+  .three { font-size: 2rem; }
+  
+  .four .text-box { 
+    width: 90%; 
+    max-width: 90%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+  
+  .text-box p { 
+    font-size: 0.85rem; 
+    line-height: 1.5;
+  }
+  
+  .fake-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+  
+  .idea-5 { font-size: 2.5rem; }
+  .idea-6 span { font-size: 7rem; }
+  .wish-hbd { font-size: 2em; }
+  .wish h5 { font-size: 1.2rem; }
+  .nine p { font-size: 1.3rem; }
   
   /* Adjust bunga untuk mobile */
   .flower-1 { width: 140px; height: 240px; left: 5%; }
@@ -707,11 +772,7 @@ body {
   
   .butterfly { width: 45px; height: 38px; }
   .water-drop { width: 40px; height: 48px; }
-
-}
-
-@supports (height: 100dvh) {
-  .container {
-    height: 100dvh;
-  }
+  
+  .six img { height: 250px; }
+  .six .hat { width: 60px; }
 }
