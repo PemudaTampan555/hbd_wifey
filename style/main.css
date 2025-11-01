@@ -707,4 +707,11 @@ body {
   
   .butterfly { width: 45px; height: 38px; }
   .water-drop { width: 40px; height: 48px; }
+
+}
+
+@supports (height: 100dvh) {
+  .container {
+    height: 100dvh;
+  }
 }
